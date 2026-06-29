@@ -301,7 +301,6 @@ curl http://localhost:8000/api/irops/recommendations/CASE001/PNR005/PAX005
 - `GET /api/irops/recommendations/{case_id}` - Get all recommendations
 - `POST /api/irops/recommendations/generate` - Generate single recommendation
 
-Full API docs: http://localhost:8000/docs
 
 ## 🧪 Testing
 
@@ -333,28 +332,6 @@ Full API docs: http://localhost:8000/docs
 3. Check recommendations appear
 4. Confirm auto-refresh works
 5. Validate recommendation details
-
-## 🛠️ Development
-
-### Adding New Features
-
-1. **New Tool**: Add to `backend/app/tools/`
-2. **New Agent**: Modify `backend/app/agents/workflow.py`
-3. **New Prompt**: Edit `backend/app/agents/prompts.py`
-4. **New UI**: Add component to `frontend/src/components/`
-
-### Customizing Prompts
-
-Edit `backend/app/agents/prompts.py`:
-- Modify decision logic
-- Adjust priority calculations
-- Change output format
-
-### Extending Data Model
-
-1. Add fields to `backend/app/models/schemas.py`
-2. Update JSON files in `backend/app/data/`
-3. Modify `backend/app/utils/data_service.py` to load new data
 
 ## 🚀 Deployment
 
@@ -395,44 +372,3 @@ FRONTEND_URL=http://localhost:3000
 ```
 NEXT_PUBLIC_API_URL=http://localhost:8000
 ```
-
-## 📝 Notes
-
-- WhatsApp integration is currently mocked (logs messages)
-- Data stored in-memory; use database for production
-- LangGraph workflows are synchronous
-- GPT-4 API calls have rate limits
-
-## 🔮 Future Enhancements
-
-- [ ] Real Twilio WhatsApp integration
-- [ ] PostgreSQL database
-- [ ] Real-time WebSocket updates
-- [ ] Multi-language support
-- [ ] Mobile app
-- [ ] Advanced analytics dashboard
-- [ ] ML-based delay prediction
-- [ ] Automated testing suite
-
-## 📄 License
-
-MIT
-
-## 🤝 Contributing
-
-Contributions welcome! Please:
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
-## 📞 Support
-
-For issues or questions:
-- Check documentation in backend/README.md and frontend/README.md
-- Review API docs at http://localhost:8000/docs
-- Open an issue on GitHub
-
----
-
-Built with ❤️ using LangChain, LangGraph, GPT-4, FastAPI, and Next.js
