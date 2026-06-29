@@ -1,0 +1,62 @@
+[
+  {
+    "origin": "CDG",
+    "destination": "JFK",
+    "flights": [
+      {
+        "flightNumber": "DL263",
+        "date": "2025-02-20",
+        "origin": "CDG",
+        "destination": "JFK",
+        "std": "2025-02-20T11:50:00Z",
+        "sta": "2025-02-20T14:50:00Z",
+        "equipment": "A330",
+        "terminal": {
+          "origin": "2E",
+          "destination": "4"
+        },
+        "availableSeats": 2,
+        "fareClassBuckets": {
+          "J": 2,
+          "Y": 3
+        }
+      },
+      {
+        "flightNumber": "DL8745",
+        "date": "2025-02-20",
+        "origin": "CDG",
+        "destination": "JFK",
+        "std": "2025-02-20T16:15:00Z",
+        "sta": "2025-02-20T19:30:00Z",
+        "equipment": "B767",
+        "terminal": {
+          "origin": "2E",
+          "destination": "4"
+        },
+        "availableSeats": 1,
+        "fareClassBuckets": {
+          "Y": 2,
+          "M": 1
+        }
+      },
+      {
+        "flightNumber": "DL8747",
+        "date": "2025-02-20",
+        "origin": "CDG",
+        "destination": "JFK",
+        "std": "2025-02-20T22:30:00Z",
+        "sta": "2025-02-21T01:45:00Z",
+        "equipment": "A350",
+        "terminal": {
+          "origin": "2E",
+          "destination": "4"
+        },
+        "availableSeats": 1,
+        "fareClassBuckets": {
+          "Y": 2,
+          "B": 1
+        }
+      }
+    ]
+  }
+]

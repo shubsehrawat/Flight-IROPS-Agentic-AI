@@ -1,0 +1,238 @@
+[
+  {
+    "pnr": "PNR005",
+    "passengerId": "PAX005",
+    "ticketNumber": "0061234005",
+    "ssr": [ "MEDA" ],
+    "checkedIn": true,
+    "loyaltyTier": "Gold",
+    "itinerary": [
+      {
+        "flightNumber": "DL8471",
+        "origin": "BLR",
+        "destination": "CDG",
+        "date": "2025-02-20",
+        "fareClass": "J",
+        "seat": "1B"
+      },
+      {
+        "flightNumber": "DL8743",
+        "origin": "CDG",
+        "destination": "JFK",
+        "date": "2025-02-20",
+        "fareClass": "J",
+        "seat": "2A"
+      }
+    ]
+  },
+
+  {
+    "pnr": "PNR006",
+    "passengerId": "PAX006",
+    "ticketNumber": "0061234006",
+    "ssr": [ "WCHR" ],
+    "checkedIn": false,
+    "loyaltyTier": "Basic",
+    "itinerary": [
+      {
+        "flightNumber": "DL8471",
+        "origin": "BLR",
+        "destination": "CDG",
+        "date": "2025-02-20",
+        "fareClass": "B",
+        "seat": "34C"
+      },
+      {
+        "flightNumber": "DL8743",
+        "origin": "CDG",
+        "destination": "JFK",
+        "date": "2025-02-20",
+        "fareClass": "B",
+        "seat": "28A"
+      }
+    ]
+  },
+
+  {
+    "pnr": "PNR007",
+    "passengerId": "PAX007",
+    "ticketNumber": "0061234007",
+    "ssr": [],
+    "checkedIn": true,
+    "loyaltyTier": "Silver",
+    "itinerary": [
+      {
+        "flightNumber": "DL8471",
+        "origin": "BLR",
+        "destination": "CDG",
+        "date": "2025-02-20",
+        "fareClass": "M",
+        "seat": "26A"
+      },
+      {
+        "flightNumber": "DL8743",
+        "origin": "CDG",
+        "destination": "JFK",
+        "date": "2025-02-20",
+        "fareClass": "M",
+        "seat": "15C"
+      }
+    ]
+  },
+
+  {
+    "pnr": "PNR008",
+    "passengerId": "PAX008",
+    "ticketNumber": "0061234008",
+    "ssr": [ "BLND" ],
+    "checkedIn": true,
+    "loyaltyTier": "Silver",
+    "itinerary": [
+      {
+        "flightNumber": "DL8471",
+        "origin": "BLR",
+        "destination": "CDG",
+        "date": "2025-02-20",
+        "fareClass": "Y",
+        "seat": "35A"
+      },
+      {
+        "flightNumber": "DL8743",
+        "origin": "CDG",
+        "destination": "JFK",
+        "date": "2025-02-20",
+        "fareClass": "Y",
+        "seat": "29A"
+      }
+    ]
+  },
+  {
+    "pnr": "PNR009",
+    "passengerId": "PAX009",
+    "ticketNumber": "0061234009",
+    "ssr": [],
+    "checkedIn": true,
+    "loyaltyTier": "Basic",
+    "itinerary": [
+      {
+        "flightNumber": "DL8471",
+        "origin": "BLR",
+        "destination": "CDG",
+        "date": "2025-02-20",
+        "fareClass": "Y",
+        "seat": "40A"
+      }
+    ]
+  },
+
+  {
+    "pnr": "PNR010",
+    "passengerId": "PAX010",
+    "ticketNumber": "0061234010",
+    "ssr": [ "VGML" ],
+    "checkedIn": true,
+    "loyaltyTier": "Gold",
+    "itinerary": [
+      {
+        "flightNumber": "DL8471",
+        "origin": "BLR",
+        "destination": "CDG",
+        "date": "2025-02-20",
+        "fareClass": "J",
+        "seat": "3A"
+      }
+    ]
+  },
+
+  {
+    "pnr": "PNR011",
+    "passengerId": "PAX011",
+    "ticketNumber": "0061234011",
+    "ssr": [],
+    "checkedIn": true,
+    "loyaltyTier": "Silver",
+    "itinerary": [
+      {
+        "flightNumber": "DL8471",
+        "origin": "BLR",
+        "destination": "CDG",
+        "date": "2025-02-20",
+        "fareClass": "M",
+        "seat": "38A"
+      },
+      {
+        "flightNumber": "DL263",
+        "origin": "CDG",
+        "destination": "JFK",
+        "date": "2025-02-20",
+        "fareClass": "M",
+        "seat": "1A"
+      }
+    ]
+  },
+
+  {
+    "pnr": "PNR012",
+    "passengerId": "PAX012",
+    "ticketNumber": "0061234012",
+    "ssr": [ "DEAF" ],
+    "checkedIn": false,
+    "loyaltyTier": "Basic",
+    "itinerary": [
+      {
+        "flightNumber": "DL8471",
+        "origin": "BLR",
+        "destination": "CDG",
+        "date": "2025-02-20",
+        "fareClass": "K",
+        "seat": "42C"
+      }
+    ]
+  },
+
+  {
+    "pnr": "PNR013",
+    "passengerId": "PAX013",
+    "ticketNumber": "0061234013",
+    "ssr": [ "WCHS" ],
+    "checkedIn": true,
+    "loyaltyTier": "Platinum",
+    "itinerary": [
+      {
+        "flightNumber": "DL8471",
+        "origin": "BLR",
+        "destination": "CDG",
+        "date": "2025-02-20",
+        "fareClass": "J",
+        "seat": "5C"
+      },
+      {
+        "flightNumber": "DL8745",
+        "origin": "CDG",
+        "destination": "JFK",
+        "date": "2025-02-20",
+        "fareClass": "J",
+        "seat": "3A"
+      }
+    ]
+  },
+
+  {
+    "pnr": "PNR014",
+    "passengerId": "PAX014",
+    "ticketNumber": "0061234014",
+    "ssr": [],
+    "checkedIn": true,
+    "loyaltyTier": "Basic",
+    "itinerary": [
+      {
+        "flightNumber": "DL8471",
+        "origin": "BLR",
+        "destination": "CDG",
+        "date": "2025-02-20",
+        "fareClass": "H",
+        "seat": "41B"
+      }
+    ]
+  }
+]

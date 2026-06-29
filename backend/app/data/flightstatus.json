@@ -1,0 +1,30 @@
+[
+  {
+    "flightNumber": "DL8471",
+    "date": "2025-02-20",
+    "origin": "BLR",
+    "destination": "CDG",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "DL8743",
+    "date": "2025-02-20",
+    "origin": "CDG",
+    "destination": "JFK",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "DL263",
+    "date": "2025-02-20",
+    "origin": "CDG",
+    "destination": "JFK",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "DL8745",
+    "date": "2025-02-20",
+    "origin": "CDG",
+    "destination": "JFK",
+    "status": "ON_TIME"
+  }
+]

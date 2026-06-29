@@ -1,0 +1,162 @@
+[
+  {
+    "flightNumber": "DL263",
+    "date": "2025-02-20",
+    "cabins": [
+      {
+        "cabinName": "Business",
+        "cabinCode": "J",
+        "rows": [
+          {
+            "rowNumber": 1,
+            "seats": [
+              {
+                "seatId": "1A",
+                "seatType": "BUSINESS",
+                "isOccupied": true,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER" ],
+                "allowedSsrs": [ "WCHR", "BLND", "DEAF", "MEDA" ]
+              },
+              {
+                "seatId": "1B",
+                "seatType": "BUSINESS",
+                "isOccupied": true,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER" ],
+                "allowedSsrs": [ "WCHR", "BLND", "DEAF", "MEDA" ]
+              },
+              {
+                "seatId": "1C",
+                "seatType": "BUSINESS",
+                "isOccupied": false,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER" ],
+                "allowedSsrs": [ "WCHR", "BLND", "DEAF", "MEDA" ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "cabinName": "Economy",
+        "cabinCode": "Y",
+        "rows": [
+          {
+            "rowNumber": 20,
+            "seats": [
+              {
+                "seatId": "20A",
+                "seatType": "STANDARD",
+                "isOccupied": true,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER", "BASIC" ],
+                "allowedSsrs": [ "BLND", "DEAF" ]
+              },
+              {
+                "seatId": "20B",
+                "seatType": "STANDARD",
+                "isOccupied": false,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER", "BASIC" ],
+                "allowedSsrs": [ "WCHR", "BLND", "DEAF" ]
+              },
+              {
+                "seatId": "20C",
+                "seatType": "STANDARD",
+                "isOccupied": true,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER", "BASIC" ],
+                "allowedSsrs": [ "BLND", "DEAF" ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  {
+    "flightNumber": "DL8745",
+    "date": "2025-02-20",
+    "cabins": [
+      {
+        "cabinName": "Economy",
+        "cabinCode": "Y",
+        "rows": [
+          {
+            "rowNumber": 18,
+            "seats": [
+              {
+                "seatId": "18A",
+                "seatType": "STANDARD",
+                "isOccupied": true,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER", "BASIC" ],
+                "allowedSsrs": [ "BLND", "DEAF" ]
+              },
+              {
+                "seatId": "18B",
+                "seatType": "STANDARD",
+                "isOccupied": true,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER", "BASIC" ],
+                "allowedSsrs": [ "BLND", "DEAF" ]
+              },
+              {
+                "seatId": "18C",
+                "seatType": "STANDARD",
+                "isOccupied": false,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER", "BASIC" ],
+                "allowedSsrs": [ "WCHR", "BLND", "DEAF" ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  {
+    "flightNumber": "DL8747",
+    "date": "2025-02-20",
+    "cabins": [
+      {
+        "cabinName": "Economy",
+        "cabinCode": "Y",
+        "rows": [
+          {
+            "rowNumber": 22,
+            "seats": [
+              {
+                "seatId": "22A",
+                "seatType": "STANDARD",
+                "isOccupied": true,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER", "BASIC" ],
+                "allowedSsrs": [ "BLND", "DEAF" ]
+              },
+              {
+                "seatId": "22B",
+                "seatType": "STANDARD",
+                "isOccupied": true,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER", "BASIC" ],
+                "allowedSsrs": [ "BLND", "DEAF" ]
+              },
+              {
+                "seatId": "22C",
+                "seatType": "STANDARD",
+                "isOccupied": false,
+                "isBlocked": false,
+                "loyaltyEligibility": [ "PLATINUM", "GOLD", "SILVER", "BASIC" ],
+                "allowedSsrs": [ "WCHR", "BLND", "DEAF" ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

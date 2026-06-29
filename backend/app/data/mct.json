@@ -1,0 +1,72 @@
+[
+  {
+    "airport": "DEL",
+    "domestic": true,
+    "minimumConnectionTimeMinutes": 50
+  },
+  {
+    "airport": "DEL",
+    "domestic": false,
+    "minimumConnectionTimeMinutes": 90
+  },
+  {
+    "airport": "BOM",
+    "domestic": true,
+    "minimumConnectionTimeMinutes": 45
+  },
+  {
+    "airport": "BOM",
+    "domestic": false,
+    "minimumConnectionTimeMinutes": 75
+  },
+  {
+    "airport": "BLR",
+    "domestic": true,
+    "minimumConnectionTimeMinutes": 60
+  },
+  {
+    "airport": "BLR",
+    "domestic": false,
+    "minimumConnectionTimeMinutes": 90
+  },
+  {
+    "airport": "JFK",
+    "domestic": true,
+    "minimumConnectionTimeMinutes": 40
+  },
+  {
+    "airport": "JFK",
+    "domestic": false,
+    "minimumConnectionTimeMinutes": 60
+  },
+  {
+    "airport": "LHR",
+    "domestic": true,
+    "minimumConnectionTimeMinutes": 45
+  },
+  {
+    "airport": "LHR",
+    "domestic": false,
+    "minimumConnectionTimeMinutes": 75
+  },
+  {
+    "airport": "CDG",
+    "domestic": true,
+    "minimumConnectionTimeMinutes": 90
+  },
+  {
+    "airport": "CDG",
+    "domestic": false,
+    "minimumConnectionTimeMinutes": 90
+  },
+  {
+    "airport": "DXB",
+    "domestic": true,
+    "minimumConnectionTimeMinutes": 60
+  },
+  {
+    "airport": "DXB",
+    "domestic": false,
+    "minimumConnectionTimeMinutes": 90
+  }
+]

@@ -1,0 +1,228 @@
+{
+  "airportCode": "CDG",
+  "currency": "EUR",
+  "hotels": [
+    {
+      "hotelId": "CDG-YOTELAIR-T2E",
+      "name": "YOTELAIR Paris Charles de Gaulle",
+      "brand": "YOTEL",
+      "distanceFromAirportKm": 0.1,
+      "isAirportHotel": true,
+      "insideAirport": true,
+      "terminalAccess": [ "T2E" ],
+      "locationNote": "Airside, Transit area of Terminal 2E near Gate L (Instant Paris area).",
+      "averageNightlyRate": 170.0,
+      "dayUseAvailable": true,
+      "dayUseRate": 90.0,
+      "rating": 4.0,
+      "businessProfile": {
+        "isBusinessFocused": true,
+        "quietWorkspaces": true,
+        "meetingRooms": false,
+        "highSpeedWifi": true,
+        "earlyCheckinAvailable": true,
+        "lateCheckoutAvailable": true,
+        "typicalBusinessGuestShare": 0.7
+      },
+      "rooms": [
+        {
+          "roomTypeId": "YOTEL-PREMIUM-CABIN",
+          "name": "Premium Cabin (Airside)",
+          "maxOccupancy": 2,
+          "bedType": "Queen",
+          "approxSizeSqm": 10,
+          "isDayUse": false,
+          "baseRate": 175.0,
+          "amenities": [
+            "Smart bed",
+            "Compact workspace",
+            "Rain shower",
+            "Soundproofing",
+            "Wi-Fi"
+          ],
+          "segmentFit": {
+            "business": 0.85,
+            "family": 0.3,
+            "budget": 0.5
+          }
+        },
+        {
+          "roomTypeId": "YOTEL-DAY-CABIN",
+          "name": "Day-use Cabin",
+          "maxOccupancy": 1,
+          "bedType": "Single",
+          "approxSizeSqm": 8,
+          "isDayUse": true,
+          "baseRate": 90.0,
+          "amenities": [
+            "Desk",
+            "Wi-Fi",
+            "Shower access"
+          ],
+          "segmentFit": {
+            "business": 0.9,
+            "family": 0.2,
+            "budget": 0.6
+          }
+        }
+      ],
+      "tags": [
+        "airside",
+        "transit",
+        "inside_airport",
+        "business_friendly",
+        "day_use"
+      ]
+    },
+    {
+      "hotelId": "CDG-SHERATON-T2",
+      "name": "Sheraton Paris Charles de Gaulle Airport Hotel",
+      "brand": "Sheraton",
+      "distanceFromAirportKm": 0.2,
+      "isAirportHotel": true,
+      "insideAirport": true,
+      "terminalAccess": [ "T2" ],
+      "locationNote": "Located in the heart of Terminal 2, directly connected to the terminal complex.",
+      "averageNightlyRate": 240.0,
+      "dayUseAvailable": true,
+      "dayUseRate": 130.0,
+      "rating": 4.4,
+      "businessProfile": {
+        "isBusinessFocused": true,
+        "quietWorkspaces": true,
+        "meetingRooms": true,
+        "highSpeedWifi": true,
+        "earlyCheckinAvailable": true,
+        "lateCheckoutAvailable": true,
+        "typicalBusinessGuestShare": 0.85
+      },
+      "rooms": [
+        {
+          "roomTypeId": "SHER-BUSINESS-KING",
+          "name": "Business King Room",
+          "maxOccupancy": 2,
+          "bedType": "King",
+          "approxSizeSqm": 24,
+          "isDayUse": false,
+          "baseRate": 250.0,
+          "amenities": [
+            "Work desk",
+            "Ergonomic chair",
+            "Soundproof windows",
+            "Wi-Fi"
+          ],
+          "segmentFit": {
+            "business": 0.95,
+            "family": 0.5,
+            "budget": 0.2
+          }
+        }
+      ],
+      "tags": [
+        "inside_airport",
+        "terminal_2",
+        "business_friendly",
+        "meeting_rooms"
+      ]
+    },
+    {
+      "hotelId": "CDG-NOVOTEL-T3",
+      "name": "Novotel Paris Charles-de-Gaulle Airport",
+      "brand": "Novotel",
+      "distanceFromAirportKm": 0.3,
+      "isAirportHotel": true,
+      "insideAirport": true,
+      "terminalAccess": [ "T3" ],
+      "locationNote": "Located near Terminal 3 with direct access via walkways and CDGVAL.",
+      "averageNightlyRate": 180.0,
+      "dayUseAvailable": false,
+      "dayUseRate": null,
+      "rating": 4.2,
+      "businessProfile": {
+        "isBusinessFocused": true,
+        "quietWorkspaces": true,
+        "meetingRooms": true,
+        "highSpeedWifi": true,
+        "earlyCheckinAvailable": true,
+        "lateCheckoutAvailable": false,
+        "typicalBusinessGuestShare": 0.7
+      },
+      "rooms": [
+        {
+          "roomTypeId": "NOVO-EXEC-KING",
+          "name": "Executive King Room",
+          "maxOccupancy": 2,
+          "bedType": "King",
+          "approxSizeSqm": 22,
+          "isDayUse": false,
+          "baseRate": 190.0,
+          "amenities": [
+            "Desk",
+            "Coffee machine",
+            "Soundproofing",
+            "Wi-Fi"
+          ],
+          "segmentFit": {
+            "business": 0.85,
+            "family": 0.6,
+            "budget": 0.3
+          }
+        }
+      ],
+      "tags": [
+        "terminal_3",
+        "airport_complex",
+        "business_friendly",
+        "family_friendly"
+      ]
+    },
+    {
+      "hotelId": "CDG-IBISSTYLES",
+      "name": "ibis Styles Paris Charles de Gaulle Airport",
+      "brand": "ibis Styles",
+      "distanceFromAirportKm": 0.4,
+      "isAirportHotel": true,
+      "insideAirport": true,
+      "terminalAccess": [ "T1", "T2", "T3" ],
+      "locationNote": "Inside the airport complex with direct access to terminals via CDGVAL shuttle.",
+      "averageNightlyRate": 150.0,
+      "dayUseAvailable": false,
+      "dayUseRate": null,
+      "rating": 4.0,
+      "businessProfile": {
+        "isBusinessFocused": false,
+        "quietWorkspaces": "limited",
+        "meetingRooms": false,
+        "highSpeedWifi": true,
+        "earlyCheckinAvailable": true,
+        "lateCheckoutAvailable": false,
+        "typicalBusinessGuestShare": 0.4
+      },
+      "rooms": [
+        {
+          "roomTypeId": "IBIS-STANDARD-DOUBLE",
+          "name": "Standard Double Room",
+          "maxOccupancy": 2,
+          "bedType": "Double",
+          "approxSizeSqm": 16,
+          "isDayUse": false,
+          "baseRate": 150.0,
+          "amenities": [
+            "Wi-Fi",
+            "TV"
+          ],
+          "segmentFit": {
+            "business": 0.6,
+            "family": 0.7,
+            "budget": 0.8
+          }
+        }
+      ],
+      "tags": [
+        "airport_complex",
+        "budget_friendly",
+        "family_friendly"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "airportCode": "CDG",
+  "lounges": [
+    {
+      "loungeId": "CDG-AF-T2E-L",
+      "name": "Air France Lounge â€“ Terminal 2E Hall L",
+      "operator": "Air France",
+      "terminal": "T2E",
+      "hall": "L",
+      "locationDescription": "Terminal 2E, Hall L, airside (non-Schengen long-haul gates).",
+      "openingHours": "05:30â€“23:30",
+      "accessRules": {
+        "allowedCabins": [ "Business", "First" ],
+        "allowedTiers": [ "SkyTeam Elite Plus" ],
+        "airlineRestriction": "Primarily Air France and SkyTeam-operated flights",
+        "dayPassAvailable": true,
+        "dayPassNote": "Paid access for some non-eligible passengers may be available depending on airline policy.",
+        "currency": "EUR"
+      },
+      "amenities": {
+        "hotFood": true,
+        "selfServiceBuffet": true,
+        "showers": true,
+        "quietZone": true,
+        "spaOrTreatmentArea": true,
+        "workstations": true,
+        "meetingRooms": false,
+        "kidsArea": true,
+        "barService": true,
+        "wifi": true
+      },
+      "businessProfile": {
+        "isBusinessFocused": true,
+        "typicalBusinessGuestShare": 0.85,
+        "goodForOvernightTransit": true
+      },
+      "tags": [
+        "long_haul",
+        "business_friendly",
+        "showers",
+        "spa",
+        "kids_area"
+      ]
+    },
+    {
+      "loungeId": "CDG-AF-T2F",
+      "name": "Air France Lounge â€“ Terminal 2F",
+      "operator": "Air France",
+      "terminal": "T2F",
+      "hall": null,
+      "locationDescription": "Terminal 2F, Schengen departure area, near central shops.",
+      "openingHours": "05:30â€“22:00",
+      "accessRules": {
+        "allowedCabins": [ "Business" ],
+        "allowedTiers": [ "SkyTeam Elite Plus" ],
+        "airlineRestriction": "Primarily Air France and SkyTeam-operated flights",
+        "dayPassAvailable": true,
+        "dayPassNote": "Paid single-entry access possible on some flights.",
+        "currency": "EUR"
+      },
+      "amenities": {
+        "hotFood": true,
+        "selfServiceBuffet": true,
+        "showers": true,
+        "quietZone": true,
+        "workstations": true,
+        "meetingRooms": false,
+        "kidsArea": false,
+        "barService": true,
+        "wifi": true
+      },
+      "businessProfile": {
+        "isBusinessFocused": true,
+        "typicalBusinessGuestShare": 0.8,
+        "goodForOvernightTransit": false
+      },
+      "tags": [
+        "schengen",
+        "business_friendly",
+        "showers",
+        "bistro_style"
+      ]
+    },
+    {
+      "loungeId": "CDG-STARALLIANCE-T1",
+      "name": "Star Alliance Lounge â€“ Terminal 1",
+      "operator": "Star Alliance",
+      "terminal": "T1",
+      "hall": null,
+      "locationDescription": "Terminal 1, near gates 10â€“38 airside.",
+      "openingHours": "Approx. 06:00â€“22:00 (varies by schedule)",
+      "accessRules": {
+        "allowedCabins": [ "Business", "First" ],
+        "allowedTiers": [ "Star Alliance Gold" ],
+        "airlineRestriction": "Star Alliance member airline flights departing from T1 gates 10â€“38.",
+        "dayPassAvailable": false,
+        "dayPassNote": "Access based on cabin class or Star Alliance Gold status."
+      },
+      "amenities": {
+        "hotFood": true,
+        "selfServiceBuffet": true,
+        "showers": true,
+        "quietZone": true,
+        "workstations": true,
+        "meetingRooms": false,
+        "kidsArea": false,
+        "barService": true,
+        "wifi": true
+      },
+      "businessProfile": {
+        "isBusinessFocused": true,
+        "typicalBusinessGuestShare": 0.9,
+        "goodForOvernightTransit": true
+      },
+      "tags": [
+        "alliance_lounge",
+        "business_friendly",
+        "star_alliance",
+        "showers"
+      ]
+    },
+    {
+      "loungeId": "CDG-YOTEL-LOUNGE-T2E",
+      "name": "YOTELAir / Instant Paris Lounge Area â€“ Terminal 2E",
+      "operator": "YOTEL / AÃ©roport de Paris",
+      "terminal": "T2E",
+      "hall": "L",
+      "locationDescription": "Terminal 2E, airside Instant Paris area near YOTELAir, Gate L.",
+      "openingHours": "24 hours (access rules depend on booking / lounge program)",
+      "accessRules": {
+        "allowedCabins": [ "Economy", "Premium Economy", "Business", "First" ],
+        "allowedTiers": [],
+        "dayPassAvailable": true,
+        "dayPassRate": 40.0,
+        "currency": "EUR",
+        "partnerCardsAccepted": [ "Priority Pass", "select card programs" ],
+        "airlineRestriction": "Non-Schengen T2E passengers only."
+      },
+      "amenities": {
+        "hotFood": "limited",
+        "selfServiceBuffet": false,
+        "showers": true,
+        "quietZone": true,
+        "workstations": true,
+        "meetingRooms": false,
+        "kidsArea": false,
+        "barService": false,
+        "wifi": true
+      },
+      "businessProfile": {
+        "isBusinessFocused": true,
+        "typicalBusinessGuestShare": 0.7,
+        "goodForOvernightTransit": true
+      },
+      "tags": [
+        "paid_lounge",
+        "priority_pass",
+        "showers",
+        "quiet_zone",
+        "economy_access"
+      ]
+    }
+  ]
+}

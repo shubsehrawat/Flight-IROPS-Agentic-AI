@@ -1,0 +1,67 @@
+[
+  {
+    "flightNumber": "DL8471",
+    "origin": "BLR",
+    "destination": "CDG",
+    "date": "2025-02-20",
+    "std": "2025-02-20T02:00:00Z",
+    "sta": "2025-02-20T08:05:00Z",
+    "terminal": {
+      "origin": "T2",
+      "destination": "2E"
+    },
+    "equipment": "A320"
+  },
+  {
+    "flightNumber": "DL8743",
+    "origin": "CDG",
+    "destination": "JFK",
+    "date": "2025-02-20",
+    "std": "2025-02-20T11:00:00Z",
+    "sta": "2025-02-20T14:15:00Z",
+    "terminal": {
+      "origin": "2E",
+      "destination": "4"
+    },
+    "equipment": "A350"
+  },
+  {
+    "flightNumber": "DL263",
+    "origin": "CDG",
+    "destination": "JFK",
+    "date": "2025-02-20",
+    "std": "2025-02-20T11:50:00Z",
+    "sta": "2025-02-20T14:50:00Z",
+    "terminal": {
+      "origin": "2E",
+      "destination": "4"
+    },
+    "equipment": "A330"
+  },
+  {
+    "flightNumber": "DL8745",
+    "origin": "CDG",
+    "destination": "JFK",
+    "date": "2025-02-20",
+    "std": "2025-02-20T16:15:00Z",
+    "sta": "2025-02-20T19:30:00Z",
+    "terminal": {
+      "origin": "2E",
+      "destination": "4"
+    },
+    "equipment": "B767"
+  },
+  {
+    "flightNumber": "DL8747",
+    "origin": "CDG",
+    "destination": "JFK",
+    "date": "2025-02-20",
+    "std": "2025-02-20T22:30:00Z",
+    "sta": "2025-02-21T01:45:00Z",
+    "terminal": {
+      "origin": "2E",
+      "destination": "4"
+    },
+    "equipment": "A330"
+  }
+]

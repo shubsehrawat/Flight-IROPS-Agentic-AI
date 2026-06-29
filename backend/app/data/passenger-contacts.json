@@ -1,0 +1,72 @@
+[
+  {
+    "partitionKey": "PNR001",
+    "rowKey": "PAX001",
+    "fullName": "John Smith",
+    "countryCode": "+1",
+    "mobileNumber": "5551234567",
+    "whatsAppNumber": "whatsapp:+15551234567",
+    "preferredChannel": "WHATSAPP",
+    "email": "john.smith@email.com"
+  },
+  {
+    "partitionKey": "PNR002",
+    "rowKey": "PAX002",
+    "fullName": "Jane Doe",
+    "countryCode": "+1",
+    "mobileNumber": "5551234568",
+    "whatsAppNumber": "whatsapp:+15551234568",
+    "preferredChannel": "SMS",
+    "email": "jane.doe@email.com"
+  },
+  {
+    "partitionKey": "PNR003",
+    "rowKey": "PAX003",
+    "fullName": "Carlos Rodriguez",
+    "countryCode": "+33",
+    "mobileNumber": "123456789",
+    "whatsAppNumber": "whatsapp:+33123456789",
+    "preferredChannel": "WHATSAPP",
+    "email": "carlos.rodriguez@email.com"
+  },
+  {
+    "partitionKey": "PNR004",
+    "rowKey": "PAX004",
+    "fullName": "Maria Garcia",
+    "countryCode": "+34",
+    "mobileNumber": "987654321",
+    "whatsAppNumber": "whatsapp:+34987654321",
+    "preferredChannel": "EMAIL",
+    "email": "maria.garcia@email.com"
+  },
+  {
+    "partitionKey": "PNR005",
+    "rowKey": "PAX005",
+    "fullName": "David Wilson",
+    "countryCode": "+44",
+    "mobileNumber": "7123456789",
+    "whatsAppNumber": "whatsapp:+447123456789",
+    "preferredChannel": "WHATSAPP",
+    "email": "david.wilson@email.com"
+  },
+  {
+    "partitionKey": "PNR010-FAM",
+    "rowKey": "PAX010-A",
+    "fullName": "Robert Johnson",
+    "countryCode": "+1",
+    "mobileNumber": "5559876543",
+    "whatsAppNumber": "whatsapp:+15559876543",
+    "preferredChannel": "SMS",
+    "email": "robert.johnson@email.com"
+  },
+  {
+    "partitionKey": "PNR010-FAM",
+    "rowKey": "PAX010-B",
+    "fullName": "Sarah Johnson",
+    "countryCode": "+1",
+    "mobileNumber": "5559876544",
+    "whatsAppNumber": "whatsapp:+15559876544",
+    "preferredChannel": "WHATSAPP",
+    "email": "sarah.johnson@email.com"
+  }
+]
